@@ -24,6 +24,26 @@ Permutation importance on breast cancer (computed with the scratch model):
 
 Full numbers in [results/metrics.json](results/metrics.json).
 
+## Run the app (ready to use)
+
+Pick a dataset, number of trees and depth, train the scratch forest live, and compare it with scikit-learn.
+
+```bash
+git clone https://github.com/shenoudaemad/random-forest-scratch
+cd random-forest-scratch
+./run_app.sh          # Windows: double-click run_app.bat
+```
+
+That creates a virtualenv, installs the requirements and starts the app. Open the printed
+address (usually http://127.0.0.1:7860) in your browser. Or do it by hand:
+
+```bash
+pip install -r requirements.txt
+python app.py
+```
+
+Needs Python 3.9+. The app is a [Gradio](https://gradio.app) UI in [`app.py`](app.py).
+
 ## Usage
 
 ```bash
